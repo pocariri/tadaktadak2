@@ -1,0 +1,20 @@
+{
+  "name": "tadaktadak",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "타닥타닥 — 떨어지는 단어를 받아쳐 커버를 벗겨내고 숨은 동물을 맞히는 싱글플레이 타자 게임",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
